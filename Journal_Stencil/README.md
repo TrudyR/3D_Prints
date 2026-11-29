@@ -22,7 +22,7 @@ The stencil is designed to sit within the page, leaving a small margin around th
 |---|---:|
 | Stencil width | 136 mm |
 | Stencil height | 201 mm |
-| Thickness | 1.2 mm |
+| Thickness | 1 mm |
 | Outer border | 3 mm |
 | Dividers | 3 mm |
 | Layout | 4 boxes (2 × 2) |
@@ -31,8 +31,8 @@ The stencil is designed to sit within the page, leaving a small margin around th
 
 | File | Description |
 |---|---|
-| `daily_stencil.stl` | STL file ready to import into Bambu Studio |
-| `daily_stencil.scad` | Editable OpenSCAD source file |
+| `rectified_pattern_v1.stl` | STL file ready to import into Bambu Studio |
+| `rectified_pattern_v1.scad` | Editable OpenSCAD source file |
 
 ## 🖨️ Printing
 
