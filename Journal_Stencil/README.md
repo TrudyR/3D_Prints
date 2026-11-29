@@ -31,8 +31,8 @@ The stencil is designed to sit within the page, leaving a small margin around th
 
 | File | Description |
 |---|---|
-| `rectified_pattern_v1.stl` | STL file ready to import into Bambu Studio |
-| `rectified_pattern_v1.scad` | Editable OpenSCAD source file |
+| `rectified_pattern_3d_v1.stl` | STL file ready to import into Bambu Studio |
+| `rectified_pattern_3d_v1.scad` | Editable OpenSCAD source file |
 
 ## 🖨️ Printing
 
